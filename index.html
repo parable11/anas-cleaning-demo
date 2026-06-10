@@ -1,28 +1,32 @@
 <!DOCTYPE html>
 <!--
-  Ana's Top Quality Cleaning — demo site (research-to-website pipeline)
-  VERIFIED (Yelp): name, phone 661-733-5478, hours Mon-Sat 7-6, services, 4.5* / 115 reviews, service-area biz, owner "Ana C."
-  OWNER MUST CONFIRM before launch: licensed/insured claim (NOT shown — unverified), founding year (omitted),
-    full service-area list, real photos for the 3 marked slots, og:image, domain for canonical + JSON-LD url,
-    that the 3 testimonial lines are acceptable / verbatim.
-  No fabricated facts. Review quotes are short, attributed to Yelp, no reviewer names.
+  Ana's Top Quality Cleaning — demo site (research-to-website pipeline) — v2, brand-matched
+  BRAND (from owner's Yelp logo): green house + cleaner mark, navy script wordmark, graph-paper motif.
+  VERIFIED (Yelp): name, phone 661-733-5478, hours Mon-Sat 7-6, services, 4.5* / 115 reviews, service-area biz, owner "Ana".
+  OWNER MUST CONFIRM before launch:
+    - preferred name: "Ana's Top Quality Cleaning" (Yelp) vs "Ana Top Quality Cleaning Service" (logo)
+    - send the real high-res logo file to replace the SVG recreation
+    - "licensed/insured" claim (NOT shown — unverified), founding year (omitted), full service-area list
+    - real photos for the 2 marked slots, og:image, domain for canonical + JSON-LD url
+    - that the 3 testimonial lines are acceptable / verbatim
+  No fabricated facts. Review quotes short, attributed to Yelp, no reviewer names.
 -->
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>document.documentElement.classList.add('js')</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z' fill='%231f5e50'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%232f8a3d' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 60 L60 24 L102 60M27 52V98M93 52V98'/%3E%3C/g%3E%3C/svg%3E" />
 <title>Ana's Top Quality Cleaning | House &amp; Commercial Cleaning in Lancaster &amp; the Antelope Valley</title>
-<meta name="description" content="Top-rated home and commercial cleaning across Lancaster, Palmdale and the Antelope Valley. Deep cleans, move-in/out, regular service. 4.5★ on Yelp. Call or text Ana for a free quote." />
-<meta name="theme-color" content="#1f5e50" />
+<meta name="description" content="Trusted home and commercial cleaning across Lancaster, Palmdale and the Antelope Valley. Deep cleans, move-in/out, regular service. 4.5★ on Yelp. Call or text Ana for a free quote." />
+<meta name="theme-color" content="#1b2b52" />
 <meta property="og:title" content="Ana's Top Quality Cleaning — Lancaster &amp; the Antelope Valley" />
 <meta property="og:description" content="Spotless homes and offices across the Antelope Valley. 4.5★ on Yelp. Free quotes — call or text (661) 733-5478." />
 <meta property="og:type" content="website" />
-<!-- TODO(owner): add <meta property="og:image"> and <link rel="canonical"> once domain is chosen -->
+<!-- TODO(owner): add og:image + canonical once domain is chosen -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,159 +46,221 @@
 </script>
 <style>
   :root{
-    --bg:#f5f7f4; --paper:#ffffff; --ink:#15201c; --muted:#4d5a54;
-    --green:#1f5e50; --green-dk:#163f37; --mint:#dcefe6; --mint-2:#eef7f2;
-    --line:#dfe6e1; --gold:#e9b949; --r:18px; --maxw:1120px;
-    --ff-d:"Fraunces",Georgia,serif; --ff:"Manrope",system-ui,sans-serif;
+    --navy:#1b2b52; --navy-2:#2c3f6e; --ink:#1b2b52; --muted:#586079;
+    --green:#2f8a3d; --green-dk:#226a2e; --green-lt:#e7f2e4; --green-soft:#f1f8ef;
+    --cream:#faf8f2; --paper:#ffffff; --line:#e6e8ef; --gold:#e3aa46;
+    --r:20px; --maxw:1120px;
+    --ff-d:"Fraunces",Georgia,serif; --ff:"Manrope",system-ui,sans-serif; --ff-s:"Dancing Script",cursive;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;font-family:var(--ff);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:var(--ff-d);font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
-  p{margin:0}
-  a{color:inherit}
+  body{margin:0;font-family:var(--ff);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:var(--ff-d);font-weight:600;line-height:1.06;letter-spacing:-.01em;margin:0}
+  p{margin:0}a{color:inherit}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
-  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:100}
+  .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:100}
   .skip:focus{left:0}
   :focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
 
+  /* graph-paper homage (very subtle), used on hero + final */
+  .graph{background-image:
+    linear-gradient(rgba(27,43,82,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(27,43,82,.04) 1px,transparent 1px);
+    background-size:26px 26px}
+
+  /* logo mark */
+  .mark{color:var(--green);display:block}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1}
+  .brand .mark{width:46px;height:46px;flex:none}
+  .wm{display:flex;flex-direction:column}
+  .wm-1{font-family:var(--ff-s);font-weight:700;color:var(--navy);font-size:1.5rem;line-height:.95}
+  .wm-2{font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--green-dk);margin-top:2px}
+
   /* buttons */
-  .btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:.7em 1.25em;border-radius:999px;
-    font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s ease,box-shadow .15s ease;white-space:nowrap}
-  .btn-pri{background:var(--green);color:#fff;box-shadow:0 6px 18px -6px rgba(31,94,80,.6)}
-  .btn-pri:hover{transform:translateY(-2px);box-shadow:0 12px 26px -8px rgba(31,94,80,.7)}
-  .btn-ghost{background:#fff;color:var(--green-dk);border:1.5px solid var(--line)}
+  .btn{display:inline-flex;align-items:center;gap:.5em;min-height:50px;padding:.75em 1.35em;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s,box-shadow .15s}
+  .btn-pri{background:var(--green);color:#fff;box-shadow:0 8px 20px -8px rgba(34,106,46,.7)}
+  .btn-pri:hover{transform:translateY(-2px);box-shadow:0 14px 28px -10px rgba(34,106,46,.8)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
   .btn-ghost:hover{transform:translateY(-2px);border-color:var(--green)}
 
   /* header */
-  header{position:sticky;top:0;z-index:50;background:rgba(245,247,244,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
-  .brand{display:flex;align-items:center;gap:10px;font-family:var(--ff-d);font-size:1.3rem;font-weight:600;text-decoration:none}
-  .spark{width:26px;height:26px;flex:none}
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,242,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
   .nav-links{display:flex;gap:26px;font-weight:600;font-size:.95rem}
-  .nav-links a{text-decoration:none;color:var(--muted)}
-  .nav-links a:hover{color:var(--green)}
+  .nav-links a{text-decoration:none;color:var(--muted)}.nav-links a:hover{color:var(--green-dk)}
   .nav-cta{display:flex;align-items:center;gap:14px}
-  .chip{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--mint);color:var(--green-dk)}
+  .chip{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--green-lt);color:var(--green-dk)}
   .dot{width:9px;height:9px;border-radius:50%;background:var(--gold)}
-  .chip.open .dot{background:#27ae60;box-shadow:0 0 0 0 rgba(39,174,96,.6);animation:pulse 2.4s infinite}
-  .chip.closed{background:#f0ece4;color:#6b6256}
+  .chip.open .dot{background:#27ae60;animation:pulse 2.4s infinite}
+  .chip.closed{background:#eee9e0;color:#6b6256}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(39,174,96,.5)}70%{box-shadow:0 0 0 8px rgba(39,174,96,0)}100%{box-shadow:0 0 0 0 rgba(39,174,96,0)}}
-  @media(max-width:780px){.nav-links{display:none}}
-  @media(max-width:480px){.nav{gap:10px}.nav-cta{gap:10px}.chip{font-size:.72rem;padding:5px 9px}.brand{font-size:1.15rem}}
+  @media(max-width:820px){.nav-links{display:none}}
+  @media(max-width:480px){.nav{gap:10px}.nav-cta{gap:10px}.chip{font-size:.72rem;padding:5px 9px}.wm-1{font-size:1.3rem}.brand .mark{width:40px;height:40px}}
 
   /* hero */
-  .hero{position:relative;overflow:hidden;background:
-     radial-gradient(120% 90% at 85% -10%,var(--mint) 0%,transparent 55%),
-     linear-gradient(180deg,var(--mint-2),var(--bg) 70%)}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:clamp(48px,8vw,96px) 0}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;color:var(--green);margin-bottom:18px}
-  h1{font-size:clamp(2.4rem,6vw,4.1rem)}
-  .lede{margin:20px 0 8px;font-size:clamp(1.05rem,2.2vw,1.22rem);color:var(--muted);max-width:36ch}
-  .stars{display:inline-flex;align-items:center;gap:10px;margin:18px 0 26px;font-weight:600}
-  .stars b{color:var(--ink)}
-  .star-row{color:var(--gold);letter-spacing:2px}
+  .hero{position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:center;padding:clamp(48px,8vw,92px) 0}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--green-dk);margin-bottom:18px}
+  h1{font-size:clamp(2.4rem,6vw,4rem);color:var(--navy)}
+  h1 em{font-style:normal;color:var(--green-dk)}
+  .lede{margin:22px 0 6px;font-size:clamp(1.06rem,2.2vw,1.24rem);color:var(--muted);max-width:38ch}
+  .stars{display:inline-flex;align-items:center;gap:10px;margin:20px 0 28px;font-weight:600}
+  .stars b{color:var(--navy)}.star-row{color:var(--gold);letter-spacing:2px}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px}
-  .hero-art{position:relative;aspect-ratio:1/1;border-radius:28px;background:
-      conic-gradient(from 200deg at 60% 40%, var(--green) 0deg, #2c7d6b 90deg, var(--mint) 200deg, var(--green-dk) 360deg);
-      box-shadow:0 30px 60px -24px rgba(22,63,55,.5);display:grid;place-items:center;overflow:hidden}
-  .hero-art .photo-slot{position:absolute;inset:14px;border-radius:20px;background:rgba(255,255,255,.12);border:1.5px dashed rgba(255,255,255,.55);
-      display:grid;place-items:center;color:rgba(255,255,255,.85);font-size:.8rem;font-weight:600;text-align:center;padding:16px}
-  .hero-art .big-spark{width:46%;height:46%;color:#fff;opacity:.95;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}
-  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-art{max-width:360px}}
+  /* hero logo card */
+  .logo-card{position:relative;border-radius:28px;background:var(--paper);border:1px solid var(--line);box-shadow:0 30px 60px -28px rgba(27,43,82,.4);padding:38px 30px;text-align:center;overflow:hidden}
+  .logo-card .glow{position:absolute;inset:auto -30% -40% -30%;height:70%;background:radial-gradient(closest-side,var(--green-lt),transparent);pointer-events:none}
+  .logo-card .mark{width:min(58%,210px);height:auto;margin:0 auto 18px;position:relative}
+  .logo-card .lc-1{font-family:var(--ff-s);font-weight:700;color:var(--navy);font-size:clamp(2rem,5vw,2.6rem);line-height:.9}
+  .logo-card .lc-2{font-size:.72rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--green-dk);margin-top:8px}
+  .logo-card .lc-3{margin-top:14px;font-weight:600;color:var(--muted);font-size:.92rem}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:30px}.logo-card{max-width:420px;margin:0 auto}}
 
-  /* sections */
-  section{padding:clamp(54px,8vw,90px) 0}
-  .sec-head{max-width:46ch;margin-bottom:38px}
-  .sec-head h2{font-size:clamp(1.8rem,4vw,2.7rem)}
+  /* trust strip */
+  .trust{background:var(--navy);color:#eaf0fb}
+  .trust .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:center;align-items:center;padding:20px 0;font-weight:600}
+  .trust .t{display:inline-flex;align-items:center;gap:9px;font-size:.98rem}
+  .trust .t svg{color:#7fe08c}
+
+  section{padding:clamp(56px,8vw,92px) 0}
+  .sec-head{max-width:48ch;margin-bottom:40px}
+  .sec-head h2{font-size:clamp(1.9rem,4vw,2.8rem);color:var(--navy)}
   .sec-head p{color:var(--muted);margin-top:12px;font-size:1.08rem}
-  .kicker{font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
+  .kicker{font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--green-dk);margin-bottom:10px}
 
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;transition:transform .2s,box-shadow .2s}
-  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(22,63,55,.35)}
-  .card .ico{width:42px;height:42px;color:var(--green);background:var(--mint);border-radius:12px;display:grid;place-items:center;margin-bottom:16px}
-  .card h3{font-size:1.22rem;margin-bottom:8px}
+  /* about */
+  .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:center}
+  .about-art{aspect-ratio:4/3;border-radius:24px;background:var(--green-soft);border:1px solid var(--green-lt);display:grid;place-items:center;position:relative;overflow:hidden}
+  .about-art .mark{width:46%}
+  .about-art .photo-slot{position:absolute;bottom:12px;left:12px;right:12px;font-size:.74rem;color:var(--green-dk);font-weight:600;opacity:.7}
+  .about-grid h2{color:var(--navy);font-size:clamp(1.8rem,4vw,2.6rem)}
+  .about-grid p{color:var(--muted);margin-top:16px;font-size:1.08rem;max-width:46ch}
+  .sig{font-family:var(--ff-s);font-weight:700;color:var(--green-dk);font-size:1.8rem;margin-top:18px}
+  @media(max-width:780px){.about-grid{grid-template-columns:1fr;gap:26px}.about-art{max-width:360px}}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 42px -22px rgba(27,43,82,.3)}
+  .card .ico{width:44px;height:44px;color:var(--green-dk);background:var(--green-lt);border-radius:12px;display:grid;place-items:center;margin-bottom:16px}
+  .card h3{font-size:1.22rem;margin-bottom:8px;color:var(--navy)}
   .card p{color:var(--muted);font-size:.97rem}
 
-  .why{background:var(--green-dk);color:#eaf3ef;border-radius:28px}
+  .why{background:var(--green-dk);color:#e9f4ea;border-radius:28px}
   .why .wrap{padding:clamp(40px,6vw,64px) clamp(24px,5vw,48px)}
   .why h2{color:#fff}
-  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;margin-top:34px}
-  .why-grid .it strong{display:block;font-family:var(--ff-d);font-size:1.7rem;color:#fff}
-  .why-grid .it span{color:#b9d3cb;font-size:.98rem}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px;margin-top:34px}
+  .why-grid .it strong{display:block;font-family:var(--ff-d);font-size:1.5rem;color:#fff;margin-bottom:4px}
+  .why-grid .it span{color:#bfe0c2;font-size:.98rem}
 
-  .reviews .cards .card{background:linear-gradient(180deg,#fff,var(--mint-2))}
-  .quote{font-family:var(--ff-d);font-size:1.12rem;color:var(--ink);margin-bottom:14px}
+  .reviews .cards .card{background:linear-gradient(180deg,#fff,var(--green-soft))}
+  .quote{font-family:var(--ff-d);font-size:1.12rem;color:var(--navy);margin-bottom:14px}
   .by{font-size:.85rem;color:var(--muted);font-weight:600}
-  .yelp-line{margin-top:26px;font-weight:600}
-  .yelp-line a{color:var(--green);text-underline-offset:3px}
+  .yelp-line{margin-top:26px;font-weight:600}.yelp-line a{color:var(--green-dk);text-underline-offset:3px}
 
-  .areas{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
-  .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600}
+  .areas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+  .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600;color:var(--navy)}
 
-  .final{background:
-      radial-gradient(100% 120% at 10% 0%,var(--mint) 0,transparent 50%),
-      var(--paper);border:1px solid var(--line);border-radius:28px;text-align:center}
-  .final .wrap{padding:clamp(44px,7vw,76px) 24px}
-  .final h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px}
-  .final p{color:var(--muted);max-width:40ch;margin:0 auto 28px;font-size:1.1rem}
+  .final{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:28px;text-align:center}
+  .final .wrap{padding:clamp(46px,7vw,78px) 24px;position:relative}
+  .final .mark{width:64px;margin:0 auto 18px}
+  .final h2{font-size:clamp(2rem,5vw,3.1rem);color:var(--navy);margin-bottom:14px}
+  .final p{color:var(--muted);max-width:42ch;margin:0 auto 28px;font-size:1.1rem}
   .final .cta-row{justify-content:center}
 
-  footer{padding:46px 0 60px;color:var(--muted);font-size:.95rem}
-  .foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-start;border-top:1px solid var(--line);padding-top:30px}
-  footer b{color:var(--ink);font-family:var(--ff-d);font-weight:600}
-  .foot-call{font-weight:700;color:var(--green);text-decoration:none;font-size:1.05rem}
+  footer{padding:48px 0 64px;color:var(--muted);font-size:.95rem}
+  .foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start;border-top:1px solid var(--line);padding-top:32px}
+  .foot-call{font-weight:700;color:var(--green-dk);text-decoration:none;font-size:1.05rem}
 
+  .reveal{will-change:opacity,transform}
   .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
   .js .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){
-    *{animation:none!important;scroll-behavior:auto!important}
-    .reveal{opacity:1;transform:none;transition:none}
-  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<!-- reusable logo mark: green house + cleaner silhouette -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 120 120">
+  <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 60 L60 24 L102 60"/><path d="M27 52 V98"/><path d="M93 52 V98"/><path d="M82 41 V27 H92 V49"/>
+  </g>
+  <g fill="currentColor"><circle cx="60" cy="49" r="6.2"/><path d="M65.5 45.5q8-2 6 5.2q-2 4-6 1.8z"/>
+    <path d="M53.6 58q6.4-4.6 12.8 0l5.2 22.4q-11.6 4.2-23.2 0z"/></g>
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+    <path d="M65.5 60.5 L78 50"/><path d="M54.5 60.5 L51.5 73"/><path d="M56.5 82 L54.5 95"/><path d="M64 82 L66 95"/>
+  </g>
+  <path fill="currentColor" d="M80 47l1.7 4.3 4.3 1.7-4.3 1.7L80 59l-1.7-4.3-4.3-1.7 4.3-1.7z"/>
+</symbol></svg>
+
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Ana's Top Quality Cleaning home">
-      <svg class="spark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z" fill="#1f5e50"/><circle cx="19" cy="4.5" r="1.6" fill="#e9b949"/></svg>
-      Ana&rsquo;s
+    <a class="brand" href="#top" aria-label="Ana's Top Quality Cleaning, home">
+      <svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wm"><span class="wm-1">Ana&rsquo;s Top Quality</span><span class="wm-2">Cleaning Service</span></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#services">Services</a>
-      <a href="#why">Why Ana&rsquo;s</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#areas">Areas</a>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a>
     </nav>
     <div class="nav-cta">
-      <span class="chip" id="status" aria-live="polite"><span class="dot"></span><span id="status-text">Checking hours…</span></span>
+      <span class="chip" id="status" aria-live="polite"><span class="dot"></span><span id="status-text">&nbsp;</span></span>
       <a class="btn btn-pri" href="tel:+16617335478">Call</a>
     </div>
   </div>
 </header>
 
-<main id="main">
-<a id="top"></a>
+<main id="main"><a id="top"></a>
 
 <!-- HERO -->
-<section class="hero" aria-labelledby="h1">
+<section class="hero graph" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div class="reveal in">
-      <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z" fill="#1f5e50"/></svg> Lancaster &amp; the Antelope Valley</span>
-      <h1 id="h1">A spotless home,<br>every single time.</h1>
-      <p class="lede">Ana&rsquo;s Top Quality Cleaning brings a kind, careful crew and spotless results to homes and offices across the Antelope Valley.</p>
+      <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z" fill="#2f8a3d"/></svg> Lancaster &amp; the Antelope Valley</span>
+      <h1 id="h1">Your home, spotless &mdash;<br>and <em>in good hands.</em></h1>
+      <p class="lede">Ana&rsquo;s Top Quality Cleaning brings a careful, kind crew to homes and offices across the Antelope Valley &mdash; and it shows.</p>
       <p class="stars"><span class="star-row" aria-hidden="true">★★★★★</span> <b>4.5</b>&nbsp;·&nbsp;115 reviews on Yelp</p>
       <div class="cta-row">
         <a class="btn btn-pri" href="tel:+16617335478">📞 Call for a free quote</a>
         <a class="btn btn-ghost" href="sms:+16617335478">💬 Text (661) 733-5478</a>
       </div>
     </div>
-    <div class="hero-art reveal in" aria-hidden="true">
-      <svg class="big-spark" viewBox="0 0 24 24" fill="none"><path d="M12 1.5l2.2 7.3L22 11l-7.8 2.2L12 21l-2.2-7.8L2 11l7.8-2.2L12 1.5z" fill="currentColor"/></svg>
-      <div class="photo-slot">Owner photo / before-after<br>slot — add real image</div>
+    <div class="logo-card reveal in">
+      <span class="glow" aria-hidden="true"></span>
+      <svg class="mark" viewBox="0 0 120 120" role="img" aria-label="Ana's Top Quality Cleaning Service logo — a green house with a cleaner"><use href="#mark"/></svg>
+      <div class="lc-1">Ana&rsquo;s Top Quality</div>
+      <div class="lc-2">Cleaning Service</div>
+      <div class="lc-3">(661) 733-5478 · Antelope Valley</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust">
+  <div class="wrap">
+    <span class="t"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.3 6.9 1-5 4.9 1.2 6.8L12 18l-6.1 3 1.2-6.8-5-4.9 6.9-1z"/></svg> 4.5★ on Yelp</span>
+    <span class="t">115 reviews</span>
+    <span class="t"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Serving the Antelope Valley</span>
+    <span class="t">Free, no-pressure quotes</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-art reveal" aria-hidden="true">
+        <svg class="mark" viewBox="0 0 120 120"><use href="#mark"/></svg>
+        <span class="photo-slot">Photo slot — add a real photo of Ana / the team</span>
+      </div>
+      <div class="reveal">
+        <p class="kicker">About Ana&rsquo;s</p>
+        <h2>Treated like our own home.</h2>
+        <p>Ana and her team clean every Antelope Valley home and office with the kind of care you&rsquo;d give your own place &mdash; thorough, dependable, and friendly from the first visit. That care is why neighbors keep coming back.</p>
+        <p>From a weekly tidy to a top-to-bottom deep clean, the goal is simple: you walk in, and everything just feels right.</p>
+        <p class="sig">&mdash; Ana</p>
+      </div>
     </div>
   </div>
 </section>
@@ -205,50 +271,30 @@
     <div class="sec-head reveal">
       <p class="kicker">What we clean</p>
       <h2>Every kind of clean, done right.</h2>
-      <p>From a weekly tidy to a top-to-bottom deep clean and move-out scrubs — residential and commercial.</p>
+      <p>Residential and commercial &mdash; from regular upkeep to the deep stuff most people skip.</p>
     </div>
     <div class="cards">
-      <div class="card reveal">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V8l6-5 6 5v13M10 21v-6h4v6"/></svg></div>
-        <h3>Regular home cleaning</h3>
-        <p>Weekly, bi-weekly or monthly upkeep that keeps your place consistently fresh.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8l14 8M19 8L5 16"/></svg></div>
-        <h3>Deep cleaning</h3>
-        <p>Top-to-bottom detail work — baseboards, kitchens, baths, the spots that get missed.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M9 12h6"/></svg></div>
-        <h3>Move-in / move-out</h3>
-        <p>Hand the keys over (or get them) spotless. Perfect for renters, owners and landlords.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c0-4 3.2-6.5 7-6.5s7 2.5 7 6.5"/></svg></div>
-        <h3>Maid service</h3>
-        <p>A trusted, friendly cleaner you&rsquo;ll be glad to see — the same care every visit.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V5h10v16M14 9h6v12M8 9h2M8 13h2M8 17h2"/></svg></div>
-        <h3>Commercial deep cleaning</h3>
-        <p>Offices, suites and storefronts kept presentable for your staff and customers.</p>
-      </div>
+      <div class="card reveal"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V8l6-5 6 5v13M10 21v-6h4v6"/></svg></div><h3>Regular home cleaning</h3><p>Weekly, bi-weekly or monthly upkeep that keeps your place consistently fresh.</p></div>
+      <div class="card reveal"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8l14 8M19 8L5 16"/></svg></div><h3>Deep cleaning</h3><p>Top-to-bottom detail work &mdash; baseboards, kitchens, baths, the spots that get missed.</p></div>
+      <div class="card reveal"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M9 12h6"/></svg></div><h3>Move-in / move-out</h3><p>Hand the keys over (or get them) spotless. Perfect for renters, owners and landlords.</p></div>
+      <div class="card reveal"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c0-4 3.2-6.5 7-6.5s7 2.5 7 6.5"/></svg></div><h3>Maid service</h3><p>A trusted, friendly cleaner you&rsquo;ll be glad to see &mdash; the same care every visit.</p></div>
+      <div class="card reveal"><div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V5h10v16M14 9h6v12M8 9h2M8 13h2M8 17h2"/></svg></div><h3>Commercial deep cleaning</h3><p>Offices, suites and storefronts kept presentable for your staff and customers.</p></div>
     </div>
   </div>
 </section>
 
 <!-- WHY -->
-<section id="why">
+<section>
   <div class="wrap">
     <div class="why reveal">
       <div class="wrap">
-        <p class="kicker" style="color:#8fd0bf">Why neighbors choose Ana&rsquo;s</p>
-        <h2>Trusted across the Antelope Valley.</h2>
+        <p class="kicker" style="color:#9bd6a0">Why neighbors choose Ana&rsquo;s</p>
+        <h2>The little things, done every time.</h2>
         <div class="why-grid">
           <div class="it"><strong>4.5★</strong><span>Averaged across 115 Yelp reviews</span></div>
           <div class="it"><strong>Spotless</strong><span>The detail-level finish reviewers mention again and again</span></div>
-          <div class="it"><strong>Free quotes</strong><span>Tell us the space — get a straight, no-pressure price</span></div>
-          <div class="it"><strong>Mon–Sat</strong><span>7:00 AM – 6:00 PM, scheduled around you</span></div>
+          <div class="it"><strong>Kind crew</strong><span>Friendly, trustworthy, and respectful of your home</span></div>
+          <div class="it"><strong>Easy to reach</strong><span>Mon–Sat, 7 AM – 6 PM &mdash; free quotes by call or text</span></div>
         </div>
       </div>
     </div>
@@ -258,10 +304,7 @@
 <!-- REVIEWS -->
 <section id="reviews" class="reviews">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker">In their words</p>
-      <h2>Real reviews, real results.</h2>
-    </div>
+    <div class="sec-head reveal"><p class="kicker">In their words</p><h2>Real reviews, real results.</h2></div>
     <div class="cards">
       <div class="card reveal"><p class="quote">&ldquo;Excellent service from start to finish.&rdquo;</p><p class="by">— Yelp review</p></div>
       <div class="card reveal"><p class="quote">&ldquo;The team was kind and left everything spotless.&rdquo;</p><p class="by">— Yelp review</p></div>
@@ -274,13 +317,9 @@
 <!-- AREAS -->
 <section id="areas">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker">Where we clean</p>
-      <h2>Serving the whole Antelope Valley.</h2>
-    </div>
+    <div class="sec-head reveal"><p class="kicker">Where we clean</p><h2>Serving the whole Antelope Valley.</h2></div>
     <div class="areas reveal">
-      <span class="pill">Lancaster</span><span class="pill">Palmdale</span><span class="pill">Quartz Hill</span>
-      <span class="pill">Antelope Valley</span><span class="pill">&amp; nearby</span>
+      <span class="pill">Lancaster</span><span class="pill">Palmdale</span><span class="pill">Quartz Hill</span><span class="pill">Antelope Valley</span><span class="pill">&amp; nearby</span>
     </div>
   </div>
 </section>
@@ -288,13 +327,14 @@
 <!-- FINAL CTA -->
 <section>
   <div class="wrap">
-    <div class="final reveal">
+    <div class="final graph reveal">
       <div class="wrap">
-        <h2>Ready for a spotless place?</h2>
+        <svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#mark"/></svg>
+        <h2>Ready for a home that feels brand new?</h2>
         <p>Call or text Ana for a free, no-pressure quote. Most quotes in minutes.</p>
         <div class="cta-row">
           <a class="btn btn-pri" href="tel:+16617335478">📞 (661) 733-5478</a>
-          <a class="btn btn-ghost" href="sms:+16617335478">💬 Text us</a>
+          <a class="btn btn-navy" href="sms:+16617335478">💬 Text us</a>
         </div>
       </div>
     </div>
@@ -304,28 +344,26 @@
 
 <footer>
   <div class="wrap foot-grid">
-    <div>
-      <b>Ana&rsquo;s Top Quality Cleaning</b><br>
-      Residential &amp; commercial · Serving the Antelope Valley
-    </div>
+    <a class="brand" href="#top" aria-label="Ana's Top Quality Cleaning, home">
+      <svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wm"><span class="wm-1">Ana&rsquo;s Top Quality</span><span class="wm-2">Cleaning Service</span></span>
+    </a>
     <div>
       <a class="foot-call" href="tel:+16617335478">(661) 733-5478</a><br>
-      Mon–Sat · 7:00 AM – 6:00 PM
+      Mon–Sat · 7:00 AM – 6:00 PM · Serving the Antelope Valley
     </div>
   </div>
 </footer>
 
 <script>
 (function(){
-  // Live open/closed status chip — computed from verified hours (Mon-Sat 7:00-18:00)
   var chip=document.getElementById('status'), txt=document.getElementById('status-text');
   if(chip&&txt){
     var now=new Date(), day=now.getDay(), h=now.getHours()+now.getMinutes()/60;
-    var open=(day>=1&&day<=6)&&h>=7&&h<18; // Sun=0 closed
+    var open=(day>=1&&day<=6)&&h>=7&&h<18;
     if(open){chip.classList.add('open');txt.textContent='Open now · til 6 PM';}
     else{chip.classList.add('closed');txt.textContent=(day===0?'Closed Sundays':'Closed · opens 7 AM');}
   }
-  // Scroll reveals (guarded by reduced-motion)
   var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var els=document.querySelectorAll('.reveal:not(.in)');
   if(rm||!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('in')});return;}
